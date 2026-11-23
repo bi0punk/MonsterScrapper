@@ -13,3 +13,8 @@ venv/
 .idea/
 .DS_Store
 *.log
+
+# CSVs generados por los scrapers
+si_productos_cerveza_*.csv
+tt_productos_cerveza_*.csv
+comparacion_cerveza_*.csv

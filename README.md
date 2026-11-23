@@ -102,7 +102,7 @@ CI — GitHub Actions (`.github/workflows/ci.yml`) sobre Python 3.12, disparado 
 
 ## Datos
 
-- CSVs `productos_cerveza_*.csv` generados por los scripts (gitignored, se regeneran).
+- CSVs generados (`si_productos_cerveza_*.csv`, `tt_productos_cerveza_*.csv` y `comparacion_cerveza_*.csv`) ignorados por git (se regeneran).
 - Sin base de datos; la comparación se hace sobre los CSVs del directorio.
 
 ## Roadmap
